@@ -22,8 +22,7 @@ I work on backend services, data pipelines, LLM workflows, and API integrations.
 - In-house fetch and extraction work that replaced paid vendor paths
 - LLM structured extraction, with a focus on cost, throughput, and caching
 - ERP and REST integrations, including tested middleware and idempotent writes
-- Full-stack product work in React and Next.js for live client and GTM surfaces
-- Alerting and UAT so production issues get caught the same day
+- Full-stack product work in React and Next.js for live project and GTM surfaces
 
 ## Stack
 
@@ -34,10 +33,6 @@ I work on backend services, data pipelines, LLM workflows, and API integrations.
 **AI:** OpenAI, Gemini, Groq  
 **Automation:** Puppeteer, Playwright  
 **Infra:** Docker, AWS EC2, CI/CD
-
-## Private work
-
-If the repo list looks thin, that is expected. Happy to walk through architecture, tradeoffs, and results in a conversation, or do a take-home if that is more useful.
 
 ## Contact
 
